@@ -49,7 +49,7 @@ class Employee:
         self.salary = salary
 
 employees = [
-    Employee("Ali", 3000),
+    Employee("Ali", 6000),
     Employee("Vali", 5000),
     Employee("Sami", 4500),
     Employee("Lola", 5500),
